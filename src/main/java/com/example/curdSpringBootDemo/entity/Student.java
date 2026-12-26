@@ -1,16 +1,20 @@
 package com.example.curdSpringBootDemo.entity;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
 @Entity
 public class Student {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private int age;
     private String name;
     private String email;
+    private Boolean deleted;
 
     public Long getId() {
         return id;
@@ -22,6 +26,14 @@ public class Student {
 
     private int rollNo;
     private String subject;
+
+    public boolean isDeleted() {
+        return deleted;
+    }
+
+    public void setDeleted(boolean deleted) {
+        this.deleted = deleted;
+    }
 
     public int getAge() {
         return age;
