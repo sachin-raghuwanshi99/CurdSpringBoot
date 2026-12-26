@@ -11,7 +11,6 @@ public class CurdSpringBootDemoApplication {
 
 		SpringApplication.run(CurdSpringBootDemoApplication.class, args);
 
-		System.out.println("hello world");
 	}
 
 }
